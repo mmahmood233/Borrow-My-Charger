@@ -1,5 +1,7 @@
 # Borrow My Charger
 
+![Borrow My Charger home page](docs/screenshots/home.png)
+
 ## Overview
 Borrow My Charger is a web application that connects electric vehicle (EV) owners with homeowners who have EV charging points. The platform enables homeowners to list their charging points for rental, while EV owners can search for and book available charging points in their area.
 
