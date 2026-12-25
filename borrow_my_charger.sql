@@ -58,17 +58,17 @@ CREATE TABLE IF NOT EXISTS messages (
 
 -- Insert admin user
 INSERT INTO users (name, email, password, role, status) VALUES 
-('User Lee Griffiths', 'admin@admin.com', '$2y$10$mQ0.KjOJVYwcRUCQYdar1OQJ9UjlU7MJ1YPRH9iA/Yce7xTnn0oGO', 'admin', 'approved');
+('User Lee Griffiths', 'admin@admin.com', '$2y$10$WCJ8f6PkbRNLYkgop.ewku73EYNtR/5cEK5VMvt6s6Jn9HYOzRNVK', 'admin', 'approved');
 -- Password: 123456
 
 -- Insert homeowner
 INSERT INTO users (name, email, password, role, status) VALUES 
-('Lee Griffiths', 'lee@lee.com', '$2y$10$mQ0.KjOJVYwcRUCQYdar1OQJ9UjlU7MJ1YPRH9iA/Yce7xTnn0oGO', 'homeowner', 'approved');
+('Lee Griffiths', 'lee@lee.com', '$2y$10$WCJ8f6PkbRNLYkgop.ewku73EYNtR/5cEK5VMvt6s6Jn9HYOzRNVK', 'homeowner', 'approved');
 -- Password: 123456
 
 -- Insert EV owner
 INSERT INTO users (name, email, password, role, status) VALUES 
-('User Lee Griffiths', 'user@user.com', '$2y$10$mQ0.KjOJVYwcRUCQYdar1OQJ9UjlU7MJ1YPRH9iA/Yce7xTnn0oGO', 'user', 'approved');
+('User Lee Griffiths', 'user@user.com', '$2y$10$WCJ8f6PkbRNLYkgop.ewku73EYNtR/5cEK5VMvt6s6Jn9HYOzRNVK', 'user', 'approved');
 -- Password: 123456
 
 -- Insert charge point
@@ -86,7 +86,7 @@ VALUES (3, 1, '2025-04-15', '14:30:00', 'I need to charge my Tesla');
 --     CONCAT('User ', n) AS name,
 --     CONCAT('user', n, '@example.com') AS email,
 --     -- Using the same hashed password as in your sample data: 'password'
---     '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi' AS password,
+--     '$2y$10$WCJ8f6PkbRNLYkgop.ewku73EYNtR/5cEK5VMvt6s6Jn9HYOzRNVK' AS password,
 --     -- First 50 are admins, next 100 are users, the rest are homeowners
 --     CASE 
 --         WHEN n <= 50 THEN 'admin'

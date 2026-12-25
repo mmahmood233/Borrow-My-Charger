@@ -25,23 +25,8 @@ class User {
         $user = $stmt->fetch(PDO::FETCH_ASSOC);
         
         if ($user) {
-            // For debugging
-            // echo "User found: " . $user['email'] . "<br>";
-            // echo "Password from DB: " . $user['password'] . "<br>";
-            // echo "Entered password: " . $password . "<br>";
-            // echo "Role: " . $user['role'] . "<br>";
-            // echo "Status: " . $user['status'] . "<br>";
-            
-            // Special case for test accounts during development
-            if (($user['role'] === 'admin' && $email === 'admin@admin.com' && $password === '123456') ||
-                ($user['role'] === 'homeowner' && $email === 'lee@lee.com' && $password === '123456') ||
-                ($user['role'] === 'user' && $email === 'user@user.com' && $password === '123456')) {
-                return $user;
-            }
-            
             // Check if password matches
             $passwordVerified = password_verify($password, $user['password']);
-            // echo "Password verified: " . ($passwordVerified ? 'Yes' : 'No') . "<br>";
             
             if ($passwordVerified) {
                 // Check status for non-admin users

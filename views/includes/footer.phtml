@@ -90,7 +90,7 @@
     // Load Google Maps API only if it hasn't been loaded yet
     if (typeof google === 'undefined' || typeof google.maps === 'undefined') {
         var script = document.createElement('script');
-        script.src = "https://maps.googleapis.com/maps/api/js?key=AIzaSyBULjLtnYxV3pCL1g7GwwDfU_ZFYCcLJmM&callback=googleMapsCallback";
+        script.src = "https://maps.googleapis.com/maps/api/js?key=<?= urlencode(getenv('GOOGLE_MAPS_API_KEY') ?: '') ?>&callback=googleMapsCallback";
         script.async = true;
         script.defer = true;
         document.head.appendChild(script);
